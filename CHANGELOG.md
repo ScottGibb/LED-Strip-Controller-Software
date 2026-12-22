@@ -2,11 +2,9 @@
 
 ## [1.2.0](https://github.com/ScottGibb/LED-Strip-Controller-Software/compare/v1.1.0...v1.2.0) (2026-02-03)
 
-
 ### Features
 
 * add submodule ([84ef06a](https://github.com/ScottGibb/LED-Strip-Controller-Software/commit/84ef06a645679053be87eb716654677f5bced930))
-
 
 ### Bug Fixes
 
@@ -15,11 +13,9 @@
 
 ## [1.1.0](https://github.com/ScottGibb/LED-Strip-Controller-Software/compare/v1.0.0...v1.1.0) (2025-12-15)
 
-
 ### Features
 
 * **ci:** Update Dependabot auto-merge workflow ([39df318](https://github.com/ScottGibb/LED-Strip-Controller-Software/commit/39df318501bd33f161315435acf51a4c3701264c))
-
 
 ### Bug Fixes
 
@@ -28,12 +24,10 @@
 
 ## 1.0.0 (2025-12-01)
 
-
 ### Features
 
 * Add Release please ([a943a29](https://github.com/ScottGibb/LED-Strip-Controller-Software/commit/a943a29416bb88cbdde5a0f1e52df2963c9ae50b))
 * Use latest tui version ([80aec7b](https://github.com/ScottGibb/LED-Strip-Controller-Software/commit/80aec7b2842061a7c487bc2473bb1a17a52e5db8))
-
 
 ### Bug Fixes
 
