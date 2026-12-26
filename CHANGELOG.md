@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/ScottGibb/LED-Strip-Controller-Software/compare/v1.3.0...v1.4.0) (2026-12-26)
+
+
+### Features
+
+* **tui:** show live Git metadata with TUI v0.6.0 ([c42ac08](https://github.com/ScottGibb/LED-Strip-Controller-Software/commit/c42ac0899a500ab0da041fc2759d3c411c7db418))
+
 ## [1.3.0](https://github.com/ScottGibb/LED-Strip-Controller-Software/compare/v1.2.0...v1.3.0) (2026-12-22)
 
 ### Features
